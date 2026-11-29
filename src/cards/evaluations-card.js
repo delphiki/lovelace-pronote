@@ -88,7 +88,7 @@ class PronoteEvaluationsCard extends BasePeriodRelatedPronoteCard {
             ];
 
             // Va chercher les couleurs des matières
-            const lessons = this.hass.states[this.config.entity.replace("_evaluations", "_period_s_timetable")].attributes['lessons']
+            const lessons = this.hass.states[this.config.entity.replace("_evaluations", "_period_s_timetable")]?.attributes['lessons']
             var lessons_colors = {};
             if (lessons) {
                 for (let index = 0; index < lessons.length; index++) {
