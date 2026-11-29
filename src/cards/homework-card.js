@@ -127,7 +127,7 @@ class PronoteHomeworkCard extends BasePronoteCard {
         }
 
         const stateObj = this.hass.states[this.config.entity];
-        const homework = this.hass.states[this.config.entity].attributes['homework'];
+        const homework = stateObj?.attributes['homework'];
 
         if (stateObj) {
             const currentWeekNumber = new Date().getWeekNumber();
