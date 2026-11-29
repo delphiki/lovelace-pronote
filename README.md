@@ -6,13 +6,23 @@ Cards to display the data of the [Pronote integration for Home Assistant](https:
 
 The [Pronote integration](https://github.com/delphiki/hass-pronote) must be installed first: the cards read its sensors.
 
-### Using HACS
+### Using the Home Assistant Marketplace (2026.11 and newer)
 
-Click this button to open the repository in HACS on your Home Assistant, then download **Pronote Cards**:
+Click this button to open the repository in the Marketplace of your Home Assistant, then install **Pronote Cards**:
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=delphiki&repository=lovelace-pronote&category=plugin)
 
 Or add it by hand:
+
+1. Go to **Settings** > **Marketplace** and select **Add from link**.
+2. Enter `delphiki/lovelace-pronote` and select **Add**. If you are asked for the type, choose **Dashboard**.
+3. Install **Pronote Cards**, then reload the browser.
+
+The dashboard resource is added automatically. If you manage your dashboard resources in YAML, the install dialog shows the resource to add.
+
+### Using HACS (2026.10 and older)
+
+The same button opens the repository in HACS. Or add it by hand:
 
 1. In HACS, open the menu (⋮) > **Custom repositories**.
 2. Add `https://github.com/delphiki/lovelace-pronote` with the type **Dashboard**.
