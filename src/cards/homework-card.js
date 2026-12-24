@@ -1,5 +1,4 @@
 import BasePronoteCard from "./base-card"
-import {unsafeHTML} from 'lit-html/directives/unsafe-html.js';
 
 const LitElement = Object.getPrototypeOf(
     customElements.get("ha-panel-lovelace")
@@ -102,7 +101,7 @@ class PronoteHomeworkCard extends BasePronoteCard {
                     <span class="homework-subject">${homework.subject}</span>
                 </label>
                 <input type="checkbox" id="homework-${index}" />
-                <span class="homework-description">${unsafeHTML(description)}</span>
+                <span class="homework-description" .innerHTML=${description}></span>
                 ${files.length > 0 ? html`<span class="homework-files">${files}</span>` : ''}
             </td>
             <td class="homework-status">
